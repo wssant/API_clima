@@ -4,12 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Clima Agora</title>
-  
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
   <div class="container">
-    <h1>🌤️ Clima Agora</h1>
+    <h1> Clima Tempo</h1>
 
     <form id="weather-form">
       <input type="text" id="city" placeholder="Digite o nome da cidade" required />
@@ -17,14 +16,38 @@
     </form>
 
     <div id="result"></div>
-    <div id="result"></div>
 
+    <section id="capitals-weather">
+      <h2>Confira o clima atual em algumas das principais capitais do Brasil.</h2>
+      <div class="cards">
+        <div class="card" id="SP">
+          <h3>São Paulo</h3>
+          <p class="temp">Temperatura: --°C</p>
+          <p class="wind">Vento: -- km/h</p>
+        </div>
+        <div class="card" id="RJ">
+          <h3>Rio de Janeiro</h3>
+          <p class="temp">Temperatura: --°C</p>
+          <p class="wind">Vento: -- km/h</p>
+        </div>
+        <div class="card" id="SSA">
+          <h3>Salvador</h3>
+          <p class="temp">Temperatura: --°C</p>
+          <p class="wind">Vento: -- km/h</p>
+        </div>
+        <div class="card" id="CWB">
+          <h3>Curitiba</h3>
+          <p class="temp">Temperatura: --°C</p>
+          <p class="wind">Vento: -- km/h</p>
+        </div>
+        <div class="card" id="BSB">
+          <h3>Brasília</h3>
+          <p class="temp">Temperatura: --°C</p>
+          <p class="wind">Vento: -- km/h</p>
+        </div>
+      </div>
+    </section>
   </div>
-
-  <h2>
-  <span id="weather-icon"></span>
-  <span id="weather-desc"></span>
-</h2>
 
   <script type="module" src="./src/js/main.js"></script>
 </body>
